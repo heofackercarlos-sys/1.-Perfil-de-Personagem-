@@ -1,0 +1,147 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+<head>
+  <meta charset="UTF-8">
+  <title>Perfil - Darth Vader</title>
+  <style>
+    body {
+      font-family: Arial, sans-serif;
+      background: #1a1a2e;
+      color: #e8e8f0;
+      padding: 40px;
+      max-width: 700px;
+      margin: 0 auto;
+    }
+
+    h1 {
+      font-size: 28px;
+      color: #AFA9EC;
+      margin-bottom: 4px;
+    }
+
+    .subtitulo {
+      color: #888;
+      font-size: 14px;
+      margin-bottom: 20px;
+    }
+
+    .perfil {
+      background: #16213e;
+      border: 1px solid #534AB7;
+      border-radius: 12px;
+      padding: 24px;
+      display: flex;
+      gap: 20px;
+      align-items: flex-start;
+    }
+
+    .avatar {
+      width: 90px;
+      height: 90px;
+      border-radius: 50%;
+      background: #534AB7;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      font-size: 28px;
+      font-weight: bold;
+      color: #EEEDFE;
+      flex-shrink: 0;
+    }
+
+    .info h2 {
+      font-size: 22px;
+      color: #AFA9EC;
+      margin-bottom: 8px;
+    }
+
+    .info p {
+      font-size: 14px;
+      color: #aaa;
+      line-height: 1.6;
+      margin-bottom: 14px;
+    }
+
+    .tag {
+      display: inline-block;
+      padding: 3px 10px;
+      border-radius: 999px;
+      font-size: 12px;
+      font-weight: bold;
+      margin: 2px;
+    }
+
+    .tag-vermelho { background: #FCEBEB; color: #791F1F; }
+    .tag-roxo     { background: #EEEDFE; color: #3C3489; }
+    .tag-azul     { background: #E6F1FB; color: #0C447C; }
+    .tag-amarelo  { background: #FAEEDA; color: #633806; }
+    .tag-verde    { background: #E1F5EE; color: #085041; }
+
+    .campo {
+      margin-top: 14px;
+      display: flex;
+      gap: 20px;
+      flex-wrap: wrap;
+    }
+
+    .campo div span {
+      display: block;
+      font-size: 11px;
+      color: #888;
+    }
+
+    .campo div strong {
+      font-size: 14px;
+      color: #e8e8f0;
+    }
+
+    .voltar {
+      display: inline-block;
+      margin-bottom: 20px;
+      color: #AFA9EC;
+      text-decoration: none;
+      font-size: 13px;
+    }
+
+    .voltar:hover {
+      text-decoration: underline;
+    }
+  </style>
+</head>
+<body>
+
+  <a href="index.html" class="voltar">← Voltar ao início</a>
+
+  <h1>Perfil de Personagem</h1>
+  <p class="subtitulo">Atividade 01 — HTML + CSS</p>
+
+  <div class="perfil">
+    <div class="avatar">DV</div>
+    <div class="info">
+      <h2>Darth Vader</h2>
+      <span class="tag tag-vermelho">Vilão</span>
+      <span class="tag tag-roxo">Sith Lord</span>
+
+      <p>
+        Antigamente Anakin Skywalker, Darth Vader é o mais temido servo do Lado Sombrio.
+        Dominado pelo ódio e pela dor, tornou-se o braço direito do Imperador Palpatine,
+        espalhando terror por toda a galáxia com sua presença imponente e respiração mecânica.
+      </p>
+
+      <p><strong style="color:#aaa; font-size:13px;">Habilidades:</strong></p>
+      <span class="tag tag-vermelho">Sabre Vermelho</span>
+      <span class="tag tag-roxo">Telecinese</span>
+      <span class="tag tag-amarelo">Estrangulamento da Força</span>
+      <span class="tag tag-azul">Precognição</span>
+      <span class="tag tag-verde">Resistência Física</span>
+
+      <div class="campo">
+        <div><span>Universo</span><strong>Star Wars</strong></div>
+        <div><span>Afiliação</span><strong>Império Galáctico</strong></div>
+        <div><span>Sabre de Luz</span><strong style="color:#E24B4A;">Vermelho</strong></div>
+      </div>
+    </div>
+  </div>
+
+</body>
+</html>
